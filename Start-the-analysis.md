@@ -1,0 +1,1 @@
+All documentation was taken from [sonar-scanner documentation](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner-for-gradle/).
