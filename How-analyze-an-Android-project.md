@@ -1,0 +1,1 @@
+docker run --name sonarqube-with-plugins-1.1.0 -d -p  9000:9000 xcesco/sonarqube-with-plugins:1.1.0
